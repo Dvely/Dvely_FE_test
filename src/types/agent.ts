@@ -1,4 +1,4 @@
-export type AiProvider = 'ANTHROPIC' | 'OPENAI'
+export type AiProvider = 'ANTHROPIC' | 'OPENAI' | 'GLM'
 
 // Backend `AgentType` enum (agent/domain/value) — `INFRA_OPERATE` (CloudOps: natural-
 // language infra queries/operations like "서버 상태 보여줘") was missing here even

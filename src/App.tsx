@@ -2467,6 +2467,7 @@ export default function App() {
             >
               <option value="ANTHROPIC">ANTHROPIC (Claude)</option>
               <option value="OPENAI">OPENAI (GPT)</option>
+              <option value="GLM">GLM</option>
             </select>
           </label>
           <label className="field">
